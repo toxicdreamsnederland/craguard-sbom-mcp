@@ -1,0 +1,12 @@
+{
+  "name": "craguard-sbom-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & stdio-to-HTTP bridge for CRAGuard (https://craguard.dynonode.com) EU Cyber Resilience Act CycloneDX 1.6 SBOM, OSV-CVE & RFC 9116 security.txt evidence.",
+  "type": "module",
+  "bin": {
+    "craguard-mcp": "./bin/craguard-mcp.mjs"
+  },
+  "license": "MIT",
+  "homepage": "https://craguard.dynonode.com/",
+  "keywords": ["eu-cra", "cyber-resilience-act", "cyclonedx", "sbom", "mcp", "security-txt", "osv"]
+}
